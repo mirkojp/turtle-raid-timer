@@ -10,6 +10,7 @@ const raids = [
 
   // --- 5-DAY CYCLE RAIDS ---
   { name: "Lower Karazhan Halls", interval: 5, anchor: "2026-02-18T04:00:00Z" },
+  { name: "Onyxia", interval: 5, anchor: "2026-02-18T04:00:00Z" },
 
   // WEEKLY FRIDAY RAIDS (7-DAY)
   { name: "Molten Core", interval: 7, anchor: "2026-02-20T04:00:00Z" },
